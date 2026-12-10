@@ -1,0 +1,22 @@
+[project]
+name = "kobo-tui"
+version = "0.1.0"
+description = "Kobo manager TUI: download manga and free ebooks, and send them (or any file) to a Kobo e-reader"
+requires-python = ">=3.12"
+dependencies = [
+    "textual>=0.60",
+    "textual-image>=0.13",
+    "pillow>=10",
+    "httpx>=0.27",
+    "tomli_w>=1.0",
+]
+
+[project.scripts]
+kobo-tui = "kobotui.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["kobotui"]
